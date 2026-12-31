@@ -20,7 +20,7 @@ class Solution {
         Arrays.fill(isPrime, true);
 
         int i=2;
-        while(i*i<n){
+        while(i*i<=n){
             if(isPrime[i]==true){
                 for(int j=i*i; j<n; j+=i){ 
                     isPrime[j] = false;
